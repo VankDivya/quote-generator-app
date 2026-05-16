@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Quote Generator with History</h1>
+
+    <div class="quote-box">
+
+        <h2>"{{ quote }}"</h2>
+
+        <p>- {{ author }}</p>
+
+        <a href="/">
+            <button>New Quote</button>
+        </a>
+
+    </div>
+
+    <h2>Quote History</h2>
+
+    {% for item in history %}
+
+    <div class="history">
+
+        <p>"{{ item[1] }}"</p>
+
+        <small>- {{ item[2] }}</small>
+
+    </div>
+
+    {% endfor %}
+
+</div>
+
+</body>
+</html>
